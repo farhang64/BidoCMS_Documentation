@@ -25,6 +25,6 @@ Before modifying it, confirm the new address with anyone who links directly to t
 
 ## View the other Settings tabs
 
-Depending on your role, the workspace also includes **Maintenance**, **OAuth**, **Search Console**, and **Analytics**. The **Analytics** tab is the Google Analytics connection workspace. Integrations and operational actions have separate configuration.
+Depending on your role, the workspace also includes **Maintenance**, [**Under Construction**](settings-under-construction.md), **OAuth**, [**Search Console**](integrations-search-console.md), [**Analytics**](integrations-google-analytics.md) and [**SSL**](settings-ssl.md). The **Analytics** tab is the Google Analytics connection workspace. Integrations and operational actions have separate configuration.
 
 See also [Email delivery](settings-email-notifications.md), [Maintenance](settings-maintenance.md), and [Site General settings](site-general-settings.md).

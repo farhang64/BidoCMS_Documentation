@@ -16,6 +16,7 @@ The first public revision contains the written guide. Demonstration screenshots 
 | `manifest.json` | Generated locale, section, article, menu, and heading catalog. |
 | `search-index.json` | Generated full-text index for the help center. |
 | `assistant-index.json` | Generated section excerpts, context, and public citation links. |
+| `privacy/en.md` | English source for the public [Privacy Policy](https://bidocms.com/privacy-policy). |
 | `ASSISTANT.md` | Retrieval and assistant integration guide. |
 
 ## Edit and publish an article
@@ -30,6 +31,10 @@ The first public revision contains the written guide. Demonstration screenshots 
 ```sh
 node build-index.cjs
 ```
+
+## Update the public Privacy Policy
+
+Edit `privacy/en.md` for policy changes and keep the section headings useful for navigation. This page is separate from the help center's article and assistant indexes. After reviewing and merging changes to `main`, publish the affected page in BidoCMS to regenerate its public HTML. Use the same publication step for documentation updates after rebuilding the help indexes.
 
 ## Add another language
 

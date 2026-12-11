@@ -2,6 +2,8 @@
 
 Open **Settings → General** and locate **Notification Enable** and **Method**. This configuration supplies the installation's outgoing mail transport. Account recovery and email delivery of temporary passwords depend on a configured mail transport. Monitor alert rules use their own recipient lists.
 
+For email branding, add [private templates to the active theme](design-theme-email-templates.md). Set the delivery provider here.
+
 ## Choose a method
 
 | Method | Values to prepare |

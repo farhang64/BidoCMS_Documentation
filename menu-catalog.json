@@ -95,6 +95,11 @@
     "parent": "nodes"
   },
   {
+    "id": "nodes.performance",
+    "label": "Page Performance",
+    "parent": "nodes"
+  },
+  {
     "id": "images",
     "label": "Images",
     "parent": null
@@ -520,6 +525,11 @@
     "parent": "settings"
   },
   {
+    "id": "settings.underConstruction",
+    "label": "Under Construction",
+    "parent": "settings"
+  },
+  {
     "id": "settings.oauth",
     "label": "OAuth",
     "parent": "settings"
@@ -533,6 +543,16 @@
     "id": "settings.googleAnalytics",
     "label": "Google Analytics",
     "parent": "settings"
+  },
+  {
+    "id": "settings.ssl",
+    "label": "SSL",
+    "parent": "settings"
+  },
+  {
+    "id": "coreVersions",
+    "label": "Core Versions",
+    "parent": null
   },
   {
     "id": "login",

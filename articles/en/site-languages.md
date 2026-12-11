@@ -22,6 +22,10 @@ Open the site's language tab and update **Website sub address**, **Title**, **De
 
 Theme variables are fields defined by the selected theme. Their names and use differ across themes. If you switch themes, check the visible variable fields and recheck the page type mappings. The CMS attempts to match the site page type to a template with the same name in the selected theme. A missing match needs manual attention.
 
+## Set title and description defaults for a language
+
+Each language can have a **Page title prefix**, **Page title suffix**, **Page description prefix** and **Page description suffix**. Use these defaults for recurring site text in metadata. A [page type](site-page-types.md) can override individual values for the same language, and each [page language](content-page-main-content.md) can turn application of a value on or off. Save the language and republish the affected pages to check the output.
+
 ## Delete a language
 
 Open the specific language tab, select **Delete**, then confirm. Removing a language deletes its page details and related content for pages associated with the site's types, including text, FAQs, videos, specifications, and comments. It also removes that language's template mappings and language-specific theme variable values. The CMS prevents deletion of the final language.

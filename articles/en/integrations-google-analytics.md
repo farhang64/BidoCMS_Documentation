@@ -13,12 +13,14 @@ Open **Settings → Analytics** to connect BidoCMS to an existing Google Analyti
 
 1. Open **Settings → Analytics** and verify the site address.
 2. Select **Connect Google Analytics**.
-3. Sign in to the account that can access the site's property and allow read access on Google's consent screen.
+3. Sign in to the account that can access the site's property and allow read access on Google's consent screen. BidoCMS saves the grant after checking access to a matching property.
 4. Back in the panel, confirm **Connected** and check **Property**, **Time zone** and **Measurement ID**. When there are multiple matching properties, BidoCMS initially picks the matching property with the lowest numeric ID.
 5. Use **Change property**, select the matching **GA4 property for this website**, then select **Use property**. BidoCMS rechecks access when saving the selection.
 6. Use **Check access** to reverify the selected property, or **Reconnect with Google** to renew consent.
 
-A rejected or cancelled reconnection preserves a previously saved grant. **Disconnect** removes the Analytics connection and its report cache. Search Console and Google Business have separate connections.
+A rejected or cancelled reconnect preserves a previously saved grant. Choose **Disconnect** and confirm to clear this installation's Analytics connection, encrypted report cache and pending connection attempts. BidoCMS normally caches historical reports for 15 minutes while connected. Search Console and Google Business connections are managed separately.
+
+Remove BidoCMS from your [Google Account third-party connections](https://myaccount.google.com/connections) if you want to revoke the shared Google application grant. This can affect other installations authorized with the same Google account. Neither action removes Analytics information already stored by Google or copies of CSV exports.
 
 ## Realtime and historical data
 
@@ -35,4 +37,4 @@ The Notifications card uses the selected property's realtime report for matching
 | Service unavailable or site verification fails | Verify the installation's public HTTPS address and ask the administrator to check the central service if the issue persists. |
 | The live card is connected and shows zero | Check realtime traffic in the selected GA4 property and confirm that the website's tracking tag is configured and receiving traffic. |
 
-[Read the individual page report](analytics-page-google-analytics.md)
+[Read the BidoCMS Privacy Policy](https://bidocms.com/privacy-policy) · [Read the individual page report](analytics-page-google-analytics.md)

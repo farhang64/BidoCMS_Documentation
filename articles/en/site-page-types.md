@@ -1,10 +1,10 @@
 # Site page types and theme template mappings
 
-Open **Site → Site NodeType** to manage site page types. A site page type is the option selected under **Pages → General → Node type**. It connects the same page to a theme template for each configured website language.
+Open **Site → Page types** to manage site page types. A site page type is the option selected under **Pages → General → Node type**. It connects the same page to a theme template for each configured website language.
 
 ## Add and map a page type
 
-1. Open **Site → Site NodeType** and select **Add Site Type**. A new editable row appears.
+1. Open **Site → Page types** and select **Add Site Type**. A new editable row appears.
 2. In **Type name**, enter a descriptive name such as `Article` or `Service`.
 3. In **color**, enter a color value such as `#475569`. This color marks pages of the type in the page tree.
 4. For each selector named with a theme and language, choose the matching template for that language.
@@ -12,7 +12,11 @@ Open **Site → Site NodeType** to manage site page types. A site page type is t
 6. Select **Save** on the row.
 7. Open a page's **General** tab, choose the type in **Node type**, and save. Preview the result in each active language.
 
-The available templates come from the theme assigned to that language. When a language's theme changes, review its mappings under **Site NodeType**. If a template needs changes, use the [theme editor](design-theme-code-editor.md) or import an updated theme.
+The available templates come from the theme assigned to that language. When a language's theme changes, review its mappings under **Page types**. If a template needs changes, use the [theme editor](design-theme-code-editor.md) or import an updated theme.
+
+## Set localized metadata defaults for one page type
+
+Set **Page title prefix**, **Page title suffix**, **Page description prefix** and **Page description suffix** separately under each language in the page type. A blank field uses the matching [website language](site-languages.md) value. Choose which of those values apply in each page’s [Main Content](content-page-main-content.md). Verify representative published pages after changing shared defaults.
 
 ## Type-level header and body fields
 

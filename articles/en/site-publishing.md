@@ -25,9 +25,12 @@ Changing **publish** to off or saving a new URL stops future generation at the p
 
 ## Read the Publish Queue
 
+Open **Publish → Publish Queue**. The progress area shows how many pages remain in the current batch and shows CPU and memory measurements when available. Select **Show details** to see individual entries. Select **Hide details** to return to the summary. The queue updates while the tab is open.
 
-Open **Publish → Publish Queue**. The progress area shows the number of remaining pages and progress for the currently observed batch. Select **Details** to see individual entries and whether they started. Select **Hide Details** to return to the progress summary. The panel updates the queue while the tab stays open.
+**No pages in the queue** or **All queued pages processed** means the visible batch has drained. Verify the public page afterward. If a page stays outdated, check its language's **publish** flag and template mapping. When serving from a CDN, also check the [publish configuration](site-publish-configuration.md) and the public result after cache updates.
 
-**Idle — queue is empty** means the currently visible queue has drained. Verify the public page afterward. If a page stays outdated, check its language's **publish** flag and template mapping. When serving from a CDN, also check the [publish configuration](site-publish-configuration.md) and the public result after cache updates.
+## Understand resource waits
+
+**Waiting for CPU budget** and **Paused for memory** describe pauses in the queue. Processing resumes when the publisher has the resources it needs. Compare the current readings with the **CPU target**, **Warning** and **Pause** thresholds. On an installation where resource limits are editable, use **Publish → Settings → Publication resource limits**. Set a whole CPU percentage from 1 to 100, enter the memory thresholds in MiB and keep the warning below the pause threshold. Choose **Save limits** to apply the settings.
 
 [Page main content](content-page-main-content.md) · [Publish configuration](site-publish-configuration.md) · [Theme activity](design-theme-history.md)

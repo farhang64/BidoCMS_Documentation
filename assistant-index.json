@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceRevision": "f3750b563aca4b86dfd09de17424fd0ccb47c50e2f050f43ff677ff71538d597",
+  "sourceRevision": "f2137ed640ba5507962d9872759a7bacf19e946acef63d88621474ed447da8c5",
   "chunks": [
     {
       "id": "en/start-first-install#:1",
@@ -352,6 +352,7 @@
       "body": "The BidoCMS panel is the administration workspace for one installation. Open the sign-in address supplied by your administrator. Each installation can have its own site domain and CMS address.",
       "url": "https://bidocms.com/docs/?article=start-panel-navigation",
       "menuIds": [
+        "coreVersions",
         "help"
       ]
     },
@@ -365,6 +366,7 @@
       "body": "1. Sign in with your administrator-provided email. Complete a verification code or password-change prompt if the panel asks for one.\n2. Choose a workspace in the sidebar. On a narrow screen, use the Open navigation button to open the menu drawer, choose a workspace, and return to the panel.\n3. Open any tabs inside the workspace. A feature may show additional tabs after you select a page, image, role, or account.\n4. Use the browser's Back and Forward buttons to move through the panel areas you visited. Some workspaces support a direct browser link to a selected item. Opening that link still requires permission to access the item and its workspace.",
       "url": "https://bidocms.com/docs/?article=start-panel-navigation#open-a-workspace",
       "menuIds": [
+        "coreVersions",
         "help"
       ]
     },
@@ -375,9 +377,24 @@
       "title": "Find your way around the BidoCMS panel",
       "heading": "Use the header",
       "anchor": "use-the-header",
-      "body": "| Control | Purpose |\n| --- | --- |\n| Open Website | Opens the public website. Check the public page there after publishing. |\n| Publish All Pages | Starts a site-wide publication for roles allowed to publish. Use it for changes intended to affect the whole site. |\n| Contextual actions | The current workspace can add controls such as Refresh notifications, a page publication action, or a theme-related publication action. |\n| Help | Opens the English documentation for BidoCMS in another browser tab. |\n\nOn mobile, the Website and publishing actions button opens a compact menu for site and publishing actions. The side menu and the header actions serve different purposes. The product name and version appear in the header. A site can also show its own name and image.",
+      "body": "| Control | Purpose |\n| --- | --- |\n| Open Website | Opens the public website. Check the public page there after publishing. |\n| Publish All Pages | Starts a site-wide publication for roles allowed to publish. Use it for changes intended to affect the whole site. |\n| Contextual actions | The current workspace can add controls such as Refresh notifications, a page publication action, or a theme-related publication action. |\n| Appearance | Switches the panel between Light, Dark and System. The preference is saved for your CMS account. System follows your device appearance. |\n| Help | Opens the English documentation for BidoCMS in another browser tab. |\n\nOn mobile, the Website and publishing actions button opens a compact menu for site and publishing actions. The side menu and the header actions serve different purposes. The product name and version appear in the header. A site can also show its own name and image.",
       "url": "https://bidocms.com/docs/?article=start-panel-navigation#use-the-header",
       "menuIds": [
+        "coreVersions",
+        "help"
+      ]
+    },
+    {
+      "id": "en/start-panel-navigation#check-the-installed-core-version:1",
+      "articleId": "start-panel-navigation",
+      "locale": "en",
+      "title": "Find your way around the BidoCMS panel",
+      "heading": "Check the installed core version",
+      "anchor": "check-the-installed-core-version",
+      "body": "If your role includes Core Versions, open it from the sidebar. Compare Installed version with the published release entries. Expand an entry to read its recorded changes and follow its GitHub links if you have repository access. Use the installed version when reporting a panel behavior or missing feature.",
+      "url": "https://bidocms.com/docs/?article=start-panel-navigation#check-the-installed-core-version",
+      "menuIds": [
+        "coreVersions",
         "help"
       ]
     },
@@ -388,9 +405,10 @@
       "title": "Find your way around the BidoCMS panel",
       "heading": "Which menus you can see",
       "anchor": "which-menus-you-can-see",
-      "body": "The sidebar and workspace tabs are filtered using your role. For example, access to Users → Roles and Users → Users can differ. An administrator role is also required for several operational settings, even where their menu is visible to a delegated account. Access to a menu can also depend on whether a parent menu is included in the same role.\n\nSelect your display name in the sidebar to open Profile. Use Log out to end your browser session, especially on a shared device.\n\n| If you are trying to… | Start here |\n| --- | --- |\n| Change public content or upload images | Pages, Images, or Site, depending on the change |\n| Confirm a change is publicly visible | Publish, then Open Website |\n| Find site health and recent activity | Notification, Monitor, or Console |\n| Manage team access | Users → Roles or Users → Users |\n| Change panel defaults or configure connections | Settings |\n| Reuse website content in another CMS | Export |\n| Handle products, orders, customer portals, or another site-specific workflow | Check the installed site's theme or app for its own documentation. The shared BidoCMS menu catalog does not define a universal commerce or customer-management workspace. |\n\nIf a colleague can see a control that is missing from your screen, tell your administrator the full menu and tab name, the action you were trying to take, and which installation you signed into. On a phone, first check the open navigation drawer and the tab strip.\n\nSee also Sign in and recover access, Manage roles, and Publish site changes.",
+      "body": "The sidebar and workspace tabs are filtered using your role. For example, access to Users → Roles and Users → Users can differ. An administrator role is also required for several operational settings, even where their menu is visible to a delegated account. Access to a menu can also depend on whether a parent menu is included in the same role.\n\nSelect your display name in the sidebar to open Profile. Use Log out to end your browser session, especially on a shared device.\n\n| If you are trying to… | Start here |\n| --- | --- |\n| Change public content or upload images | Pages, Images, or Site, depending on the change |\n| Confirm a change is publicly visible | Publish, then Open Website |\n| Find site health and recent activity | Notifications, Monitor, or Console |\n| Manage team access | Users → Roles or Users → Users |\n| Change panel defaults or configure connections | Settings |\n| Reuse website content in another CMS | Export |\n| Handle products, orders, customer portals, or another site-specific workflow | Check the installed site's theme or app for its own documentation. The shared BidoCMS menu catalog does not define a universal commerce or customer-management workspace. |\n\nIf a colleague can see a control that is missing from your screen, tell your administrator the full menu and tab name, the action you were trying to take, and which installation you signed into. On a phone, first check the open navigation drawer and the tab strip.\n\nSee also Sign in and recover access, Manage roles, and Publish site changes.",
       "url": "https://bidocms.com/docs/?article=start-panel-navigation#which-menus-you-can-see",
       "menuIds": [
+        "coreVersions",
         "help"
       ]
     },
@@ -992,6 +1010,19 @@
       ]
     },
     {
+      "id": "en/site-languages#set-title-and-description-defaults-for-a-language:1",
+      "articleId": "site-languages",
+      "locale": "en",
+      "title": "Website languages and theme variables",
+      "heading": "Set title and description defaults for a language",
+      "anchor": "set-title-and-description-defaults-for-a-language",
+      "body": "Each language can have a Page title prefix, Page title suffix, Page description prefix and Page description suffix. Use these defaults for recurring site text in metadata. A page type can override individual values for the same language, and each page language can turn application of a value on or off. Save the language and republish the affected pages to check the output.",
+      "url": "https://bidocms.com/docs/?article=site-languages#set-title-and-description-defaults-for-a-language",
+      "menuIds": [
+        "site.languages"
+      ]
+    },
+    {
       "id": "en/site-languages#delete-a-language:1",
       "articleId": "site-languages",
       "locale": "en",
@@ -1011,7 +1042,7 @@
       "title": "Site page types and theme template mappings",
       "heading": "Site page types and theme template mappings",
       "anchor": "",
-      "body": "Open Site → Site NodeType to manage site page types. A site page type is the option selected under Pages → General → Node type. It connects the same page to a theme template for each configured website language.",
+      "body": "Open Site → Page types to manage site page types. A site page type is the option selected under Pages → General → Node type. It connects the same page to a theme template for each configured website language.",
       "url": "https://bidocms.com/docs/?article=site-page-types",
       "menuIds": [
         "site.types"
@@ -1024,8 +1055,21 @@
       "title": "Site page types and theme template mappings",
       "heading": "Add and map a page type",
       "anchor": "add-and-map-a-page-type",
-      "body": "1. Open Site → Site NodeType and select Add Site Type. A new editable row appears.\n2. In Type name, enter a descriptive name such as Article or Service.\n3. In color, enter a color value such as #475569. This color marks pages of the type in the page tree.\n4. For each selector named with a theme and language, choose the matching template for that language.\n5. If this page type needs extra code, enter it in the four scope-specific fields.\n6. Select Save on the row.\n7. Open a page's General tab, choose the type in Node type, and save. Preview the result in each active language.\n\nThe available templates come from the theme assigned to that language. When a language's theme changes, review its mappings under Site NodeType. If a template needs changes, use the theme editor or import an updated theme.",
+      "body": "1. Open Site → Page types and select Add Site Type. A new editable row appears.\n2. In Type name, enter a descriptive name such as Article or Service.\n3. In color, enter a color value such as #475569. This color marks pages of the type in the page tree.\n4. For each selector named with a theme and language, choose the matching template for that language.\n5. If this page type needs extra code, enter it in the four scope-specific fields.\n6. Select Save on the row.\n7. Open a page's General tab, choose the type in Node type, and save. Preview the result in each active language.\n\nThe available templates come from the theme assigned to that language. When a language's theme changes, review its mappings under Page types. If a template needs changes, use the theme editor or import an updated theme.",
       "url": "https://bidocms.com/docs/?article=site-page-types#add-and-map-a-page-type",
+      "menuIds": [
+        "site.types"
+      ]
+    },
+    {
+      "id": "en/site-page-types#set-localized-metadata-defaults-for-one-page-type:1",
+      "articleId": "site-page-types",
+      "locale": "en",
+      "title": "Site page types and theme template mappings",
+      "heading": "Set localized metadata defaults for one page type",
+      "anchor": "set-localized-metadata-defaults-for-one-page-type",
+      "body": "Set Page title prefix, Page title suffix, Page description prefix and Page description suffix separately under each language in the page type. A blank field uses the matching website language value. Choose which of those values apply in each page’s Main Content. Verify representative published pages after changing shared defaults.",
+      "url": "https://bidocms.com/docs/?article=site-page-types#set-localized-metadata-defaults-for-one-page-type",
       "menuIds": [
         "site.types"
       ]
@@ -1161,8 +1205,22 @@
       "title": "Preview and publish pages",
       "heading": "Read the Publish Queue",
       "anchor": "read-the-publish-queue",
-      "body": "Open Publish → Publish Queue. The progress area shows the number of remaining pages and progress for the currently observed batch. Select Details to see individual entries and whether they started. Select Hide Details to return to the progress summary. The panel updates the queue while the tab stays open.\n\nIdle — queue is empty means the currently visible queue has drained. Verify the public page afterward. If a page stays outdated, check its language's publish flag and template mapping. When serving from a CDN, also check the publish configuration and the public result after cache updates.\n\nPage main content · Publish configuration · Theme activity",
+      "body": "Open Publish → Publish Queue. The progress area shows how many pages remain in the current batch and shows CPU and memory measurements when available. Select Show details to see individual entries. Select Hide details to return to the summary. The queue updates while the tab is open.\n\nNo pages in the queue or All queued pages processed means the visible batch has drained. Verify the public page afterward. If a page stays outdated, check its language's publish flag and template mapping. When serving from a CDN, also check the publish configuration and the public result after cache updates.",
       "url": "https://bidocms.com/docs/?article=site-publishing#read-the-publish-queue",
+      "menuIds": [
+        "publish",
+        "publish.queue"
+      ]
+    },
+    {
+      "id": "en/site-publishing#understand-resource-waits:1",
+      "articleId": "site-publishing",
+      "locale": "en",
+      "title": "Preview and publish pages",
+      "heading": "Understand resource waits",
+      "anchor": "understand-resource-waits",
+      "body": "Waiting for CPU budget and Paused for memory describe pauses in the queue. Processing resumes when the publisher has the resources it needs. Compare the current readings with the CPU target, Warning and Pause thresholds. On an installation where resource limits are editable, use Publish → Settings → Publication resource limits. Set a whole CPU percentage from 1 to 100, enter the memory thresholds in MiB and keep the warning below the pause threshold. Choose Save limits to apply the settings.\n\nPage main content · Publish configuration · Theme activity",
+      "url": "https://bidocms.com/docs/?article=site-publishing#understand-resource-waits",
       "menuIds": [
         "publish",
         "publish.queue"
@@ -1383,7 +1441,7 @@
       "title": "Page Main Content and SEO settings",
       "heading": "Page Main Content and SEO settings",
       "anchor": "",
-      "body": "Open Pages, select a page and its website language, then choose Main Content. This tab holds the public address, primary metadata, image selection, and publishing options for that language.\n\n| Field | What to enter or check |\n| --- | --- |\n| Name | Public short name used in the breadcrumb list. |\n| URL | Relative public path such as /admissions. Use a unique path. The form converts spaces to hyphens when saving. |\n| Short link | Read-only compact address assigned to this language version. Select Copy to copy the full URL instead of only the displayed path. |\n| canonical URL | Optional preferred URL for canonical metadata. Leave blank to use the computed address. A relative path uses the site's base address and language prefix. A full canonical URL can be supplied when intentional. |\n| Redirect URL | Optional internal destination path for requests to this page's address. Use the Redirects menu for new or changed external destinations. |\n| Title | Browser tab title and generated HTML title. Enter a clear localized title. |\n| Description | Generated meta description for this language. |\n| H1 | Primary visible heading when the theme displays the page H1. |\n| index | Generated page robots metadata. Off produces noindex and nofollow. |\n| publish | Whether this language version is included in normal public page generation. |\n| Select Image | Opens the image album to choose up to three page images. Save Main Content to commit the selection. The theme determines how it displays the images. |",
+      "body": "Open Pages, select a page and its website language, then choose Main Content. This tab holds the public address, primary metadata, image selection, and publishing options for that language.\n\n| Field | What to enter or check |\n| --- | --- |\n| Name | Public short name used in the breadcrumb list. |\n| URL | Relative public path such as /admissions. Use a unique path. The form converts spaces to hyphens when saving. |\n| Short link | Read-only compact address assigned to this language version. Select Copy to copy the full URL instead of only the displayed path. |\n| canonical URL | Optional preferred URL for canonical metadata. Leave blank to use the computed address. A relative path uses the site's base address and language prefix. A full canonical URL can be supplied when intentional. |\n| Redirect URL | Optional internal destination path for requests to this page's address. Use the Redirects menu for new or changed external destinations. |\n| Title | Browser tab title and generated HTML title. Enter a clear localized title. |\n| Description | Generated meta description for this language. |\n| Target search keywords | Editorial keywords for this page language, one keyword or phrase per line. Related pages can use them as suggested link text in the editor. This field serves the editor workflow. |\n| H1 | Primary visible heading when the theme displays the page H1. |\n| index | Generated page robots metadata. Off produces noindex and nofollow. |\n| publish | Whether this language version is included in normal public page generation. |\n| Select Image | Opens the image album to choose up to three page images. Save Main Content to commit the selection. The theme determines how it displays the images. |",
       "url": "https://bidocms.com/docs/?article=content-page-main-content",
       "menuIds": [
         "nodes.content"
@@ -1398,6 +1456,19 @@
       "anchor": "edit-or-translate-a-page",
       "body": "1. Select the page in the tree.\n2. On a multilingual site, open the exact website language you want to change.\n3. Enter the localized Name, URL, Title, Description, and H1.\n4. Check whether a canonical override or redirect is needed. Review the index and publish checkboxes.\n5. Select images if the page needs them and choose Save.\n6. Update the separate Text tab for rich-text blocks. Save each block individually.\n7. Preview and publish.\n\nSite language settings contribute the language root used by generated canonical and alternate links. The core publisher writes the stored URL path to the output. Verify the live path, canonical URL, alternate language links, and sitemap agree, especially when the installation also uses a language prefix. Changing Title and H1 can have different effects because the theme renders headings and the CMS generates metadata.",
       "url": "https://bidocms.com/docs/?article=content-page-main-content#edit-or-translate-a-page",
+      "menuIds": [
+        "nodes.content"
+      ]
+    },
+    {
+      "id": "en/content-page-main-content#apply-metadata-prefixes-and-suffixes:1",
+      "articleId": "content-page-main-content",
+      "locale": "en",
+      "title": "Page Main Content and SEO settings",
+      "heading": "Apply metadata prefixes and suffixes",
+      "anchor": "apply-metadata-prefixes-and-suffixes",
+      "body": "The Apply title prefix, Apply title suffix, Apply description prefix and Apply description suffix controls are independent for each page language. Defaults can come from the site page type or website language. The controls show the available values. Save the language after setting the switches, then preview the generated title and description. Keep any enabled shared text out of the base field to avoid repeating it.",
+      "url": "https://bidocms.com/docs/?article=content-page-main-content#apply-metadata-prefixes-and-suffixes",
       "menuIds": [
         "nodes.content"
       ]
@@ -1633,8 +1704,22 @@
       "title": "Page text and rich-text editor",
       "heading": "Text insights",
       "anchor": "text-insights",
-      "body": "| Section | What it shows |\n| --- | --- |\n| Document outline | Heading levels and heading text. Select a heading to navigate to it. |\n| Search Console queries | Web search queries for the saved page URL when Search Console is connected and you have access. The editor uses up to the last 90 days and orders results by impressions. |\n| Word & phrase frequency | Frequent single words and phrases. Phrase-length filters, hover highlights, and match navigation help review repeated text. Common words are excluded for the text language. |\n| Document overview | Counts for words, unique words, characters, and headings. |\n| AI writing assistant | AI writing controls for selected text or the current document, subject to provider configuration and access. |\n\nDrag the separator to adjust the available width where the layout shows the insights panel beside the editor. With the separator focused, the arrow keys also resize it. Home and End set its smallest and largest available widths. Review AI suggestions and save the text after applying changes. If Search Console queries are unavailable, first save a valid page URL for the selected language and check the page's Search Console connection and data.\n\nAI writing assistant · Site page type mappings · Media album · Publishing",
+      "body": "| Section | What it shows |\n| --- | --- |\n| Document outline | Heading levels and heading text. Select a heading to navigate to it. |\n| Search Console queries | Web search queries for the saved page URL when Search Console is connected and you have access. The editor uses up to the last 90 days and orders results by impressions. |\n| Word & phrase frequency | Frequent single words and phrases. Phrase-length filters, hover highlights, and match navigation help review repeated text. Common words are excluded for the text language. |\n| Links | Ancestor and sibling pages in the current language, target keywords, and controls for building or removing links when available. |\n| Document overview | Counts for words, unique words, characters, and headings. |\n| AI writing assistant | AI writing controls for selected text or the current document, subject to provider configuration and access. |\n\nDrag the separator to adjust the available width where the layout shows the insights panel beside the editor. With the separator focused, the arrow keys also resize it. Home and End set its smallest and largest available widths. Review AI suggestions and save the text after applying changes. If Search Console queries are unavailable, first save a valid page URL for the selected language and check the page's Search Console connection and data.",
       "url": "https://bidocms.com/docs/?article=content-text-editor#text-insights",
+      "menuIds": [
+        "nodes.content",
+        "nodes.text"
+      ]
+    },
+    {
+      "id": "en/content-text-editor#add-links-from-the-insights-sidebar:1",
+      "articleId": "content-text-editor",
+      "locale": "en",
+      "title": "Page text and rich-text editor",
+      "heading": "Add links from the insights sidebar",
+      "anchor": "add-links-from-the-insights-sidebar",
+      "body": "1. Open Links in the editor sidebar. Review the published ancestor pages and sibling pages in the same language.\n2. Select one anchor phrase per internal destination from that page’s target search keywords. Under External links, enter Anchor text and the full URL on another site. Choose Add another link for another destination.\n3. Select an available AI credential and model, then use Link selected anchors. The editor reuses a suitable phrase already in the draft and can ask the selected model to revise a passage where a phrase needs to be introduced.\n4. Verify each link and nearby wording. Use Undo link changes if you need to reverse the latest eligible operation, then save.\n\nRemove all links removes link markup from the draft and keeps the visible content. Review the resulting draft before saving.\n\nAI writing assistant · Site page type mappings · Media album · Publishing",
+      "url": "https://bidocms.com/docs/?article=content-text-editor#add-links-from-the-insights-sidebar",
       "menuIds": [
         "nodes.content",
         "nodes.text"
@@ -1978,6 +2063,45 @@
       ]
     },
     {
+      "id": "en/design-theme-email-templates#:1",
+      "articleId": "design-theme-email-templates",
+      "locale": "en",
+      "title": "Brand transactional email with theme templates",
+      "heading": "Brand transactional email with theme templates",
+      "anchor": "",
+      "body": "A theme can provide private HTML templates for the CMS email sender. Use them to brand account verification, account creation, temporary passwords, password resets, contact submissions and monitoring alerts. SMTP settings still control how the messages are delivered.",
+      "url": "https://bidocms.com/docs/?article=design-theme-email-templates",
+      "menuIds": [
+        "themes.themes"
+      ]
+    },
+    {
+      "id": "en/design-theme-email-templates#add-a-layout-or-message-template:1",
+      "articleId": "design-theme-email-templates",
+      "locale": "en",
+      "title": "Brand transactional email with theme templates",
+      "heading": "Add a layout or message template",
+      "anchor": "add-a-layout-or-message-template",
+      "body": "Place UTF-8 HTML files inside private/emails/ in the theme package. Each file can be up to 128 KiB. Add layout.html for the shared design. Include {{content}} exactly once in the layout and put it inside a suitable HTML container. Include {{footer}} if you want the standard footer. Use a public URL for any image recipients need to load.\n\nFor an individual email, add one of these body templates. Include {{content}} once to retain the original message body, or insert the required action and message fields explicitly.\n\n| Filename | Fields to keep when replacing the body |\n| --- | --- |\n| account-verification.html | {{verificationUrl}}, {{loginUrl}} and the generated {{temporaryPassword}} when supplied. |\n| account-created.html | {{loginUrl}} and the generated {{temporaryPassword}} when supplied. |\n| temporary-password.html | {{loginUrl}} and {{temporaryPassword}}. |\n| password-reset.html | {{resetUrl}} and {{expiresMinutes}}. |\n| contact-submission.html | Each populated field from firstName, lastName, contactEmail, phone, message and jobTitle. |\n| monitor-alert.html | The ruleName, metricLabel, threshold, durationMinutes, currentValue, runtimeLabel and timestamp fields. |\n\nUse plain HTML labels and place contact form and monitoring values in visible text. Keep credentials out of the package. BidoCMS supplies the message subject, sender, recipients and delivery settings.",
+      "url": "https://bidocms.com/docs/?article=design-theme-email-templates#add-a-layout-or-message-template",
+      "menuIds": [
+        "themes.themes"
+      ]
+    },
+    {
+      "id": "en/design-theme-email-templates#activate-and-verify:1",
+      "articleId": "design-theme-email-templates",
+      "locale": "en",
+      "title": "Brand transactional email with theme templates",
+      "heading": "Activate and verify",
+      "anchor": "activate-and-verify",
+      "body": "Publish the theme to apply its private templates. Trigger a representative message with a test account or mailbox and check its layout and action links. If a custom body is missing or invalid, BidoCMS uses the original message. If the layout is missing or invalid, BidoCMS uses the standard footer.\n\nSet up email delivery · Import or publish a theme",
+      "url": "https://bidocms.com/docs/?article=design-theme-email-templates#activate-and-verify",
+      "menuIds": [
+        "themes.themes"
+      ]
+    },
+    {
       "id": "en/design-theme-figma#:1",
       "articleId": "design-theme-figma",
       "locale": "en",
@@ -2092,7 +2216,7 @@
       "title": "Browse, create, and import themes",
       "heading": "What a packaged theme contains",
       "anchor": "what-a-packaged-theme-contains",
-      "body": "At the archive root, BidoCMS expects a setting.json file and a components/ directory. Include a scripts array in setting.json, even if the theme has no scripts. A component directory needs an HTML file with the same base name. The package can also include styles, images, fonts, scripts, and other theme assets. An optional image/theme.png supplies the gallery preview.\n\nExample component paths are components/StoryCard/StoryCard.html and components/StoryCard/StoryCard.css. Use a supported theme package structure when creating files in the editor. Keep deployment credentials in the server's environment configuration.\n\nTheme code editor · Deploy from Git · Map site page types",
+      "body": "At the archive root, BidoCMS expects a setting.json file and a components/ directory. Include a scripts array in setting.json, even if the theme has no scripts. A component directory needs an HTML file with the same base name. The package can also include styles, images, fonts, scripts, and other theme assets. An optional image/theme.png supplies the gallery preview.\n\nExample component paths are components/StoryCard/StoryCard.html and components/StoryCard/StoryCard.css. Use a supported theme package structure when creating files in the editor. Keep deployment credentials in the server's environment configuration.\n\nBrand transactional emails · Theme code editor · Deploy from Git · Map site page types",
       "url": "https://bidocms.com/docs/?article=design-theme-gallery#what-a-packaged-theme-contains",
       "menuIds": [
         "themes",
@@ -2444,7 +2568,7 @@
       "title": "Use AI in the rich-text editor",
       "heading": "Work with a passage or the full document",
       "anchor": "work-with-a-passage-or-the-full-document",
-      "body": "1. Open the existing editor in the desired content language.\n2. Select a passage first if the change should target only that text.\n3. Open the editor's AI conversation and verify the Selected passage preview. Choose Remove in that preview to clear it and work with the document as a whole.\n4. Select a saved credential and compatible model. Enter an instruction, such as “Shorten this paragraph to three sentences and preserve the booking link.”\n5. Choose Send. Each message sends the full editor document and, if present, the marked passage to the chosen model. The instruction can be up to 6,000 characters.\n6. Read the answer and check the editor. A reply-only answer does not replace content. An accepted edit may replace the selected passage or the complete editor document according to the instruction.\n7. Use the surrounding editor's normal save workflow after reviewing the result. Follow the page's normal publishing workflow if the change should appear publicly.",
+      "body": "1. Open the existing editor in the desired content language.\n2. Select a passage first if the change should target only that text.\n3. Open the editor's AI conversation and verify the Selected passage preview. Choose Remove in that preview to clear it and work with the document as a whole.\n4. Select a saved credential and compatible model. Enter an instruction, such as “Shorten this paragraph to three sentences and preserve the booking link.”\n5. Choose Send. Each message sends the full editor document and, if present, the marked passage to the chosen model. The instruction can be up to 6,000 characters.\n6. Read the answer and check the editor. A reply-only answer does not replace content. An accepted edit is applied to the open draft. It can target a specific passage and leave the surrounding content in place. Review the changed text highlighted in the editor.\n7. Use Save or Save & close after reviewing the result. Follow the page's normal publishing workflow if the change should appear publicly.",
       "url": "https://bidocms.com/docs/?article=ai-rich-text-editor#work-with-a-passage-or-the-full-document",
       "menuIds": [
         "ai"
@@ -2457,7 +2581,7 @@
       "title": "Use AI in the rich-text editor",
       "heading": "Revert or retry an edit",
       "anchor": "revert-or-retry-an-edit",
-      "body": "- Use Revert AI edit to restore the preceding document when it still matches the AI revision.\n- If the editor says the document changed while waiting, review the latest content, select the passage again if needed and resend.\n- If unsupported markup prevented the edit, try a simpler change or select a smaller passage.\n- If the Send button is disabled, enter an instruction and select a compatible key and model. The button is also disabled while a request is pending.\n\nManage AI provider keys",
+      "body": "- Use Undo AI edit to restore the preceding document when it still matches the AI revision.\n- If the editor says the document changed while waiting, review the latest content, select the passage again if needed and resend.\n- If unsupported markup prevented the edit, try a simpler change or select a smaller passage.\n- If the Send button is disabled, enter an instruction and select a compatible key and model. The button is also disabled while a request is pending.\n\nManage AI provider keys",
       "url": "https://bidocms.com/docs/?article=ai-rich-text-editor#revert-or-retry-an-edit",
       "menuIds": [
         "ai"
@@ -2470,7 +2594,7 @@
       "title": "Compare Search Console, Google Analytics and URL Inspection",
       "heading": "Compare Search Console, Google Analytics and URL Inspection",
       "anchor": "",
-      "body": "BidoCMS has several Google reporting views. Choose one by the question you want to answer. The reports use different event definitions, dates and scopes, so matching totals should not be expected.\n\n| Question | Workspace | Scope |\n| --- | --- | --- |\n| What queries, countries or devices produced Google Search clicks for this page? | Pages → Analytics → Performance | Selected localized page scope and Google search type. |\n| Did a page receive traffic from Discover? | Pages → Analytics → Discover | The page's Google Discover activity where Google returns sufficient data. |\n| Which sessions, events and engagement did GA4 record for this page? | Pages → Analytics → Analytics | The localized page path and matching GA4 website streams in the selected property. |\n| How many users were active on the website recently? | Notifications → Google Analytics live | Realtime active users for matching website streams in the selected GA4 property. |\n| Has Google indexed the localized URL, and which canonical does it use? | Pages → Search Engines | Google's stored inspection for the exact localized public URL. |",
+      "body": "BidoCMS has several Google reporting views. Choose one by the question you want to answer. The reports use different event definitions, dates and scopes, so matching totals should not be expected.\n\n| Question | Workspace | Scope |\n| --- | --- | --- |\n| What queries, countries or devices produced Google Search clicks for this page? | Pages → Analytics → Performance | Selected localized page scope and Google search type. |\n| Did a page receive traffic from Discover? | Pages → Analytics → Discover | The page's Google Discover activity where Google returns sufficient data. |\n| Which sessions, events and engagement did GA4 record for this page? | Pages → Analytics → Analytics | The localized page path and matching GA4 website streams in the selected property. |\n| How many users were active on the website recently? | Notifications → Google Analytics live | Realtime active users for matching website streams in the selected GA4 property. |\n| How did the page perform for real users or in a controlled test? | Pages → Page Performance | CrUX field data where available and Lighthouse lab measurements for the selected URL and device. |\n| Has Google indexed the localized URL, and which canonical does it use? | Pages → Search Engines | Google's stored inspection for the exact localized public URL. |",
       "url": "https://bidocms.com/docs/?article=analytics-compare-google-reports",
       "menuIds": [
         "nodes.analytics"
@@ -2496,7 +2620,7 @@
       "title": "Compare Search Console, Google Analytics and URL Inspection",
       "heading": "Investigate a missing report",
       "anchor": "investigate-a-missing-report",
-      "body": "1. Check whether the expected provider connection is active under Settings → Search Console or Settings → Analytics.\n2. In Pages, select the intended language and check the displayed public URL, including the locale prefix or trailing slash.\n3. Check the available report source, range, filters and provider notes.\n4. For recent publication or canonical changes, use Search Engines and compare Google's last crawl with the publication timing.\n5. For historical search traffic, check the archive coverage. For GA4 traffic, verify the selected property and compare the public tracking stream in GA4.\n\nRead Search Console data · Read historical GA4 · Read realtime GA4 · Inspect indexing status",
+      "body": "1. Check whether the expected provider connection is active under Settings → Search Console or Settings → Analytics.\n2. In Pages, select the intended language and check the displayed public URL, including the locale prefix or trailing slash.\n3. Check the available report source, range, filters and provider notes.\n4. For recent publication or canonical changes, use Search Engines and compare Google's last crawl with the publication timing.\n5. For historical search traffic, check the archive coverage. For GA4 traffic, verify the selected property and compare the public tracking stream in GA4.\n\nRead Search Console data · Read historical GA4 · Read realtime GA4 · Inspect indexing status · Measure page quality",
       "url": "https://bidocms.com/docs/?article=analytics-compare-google-reports#investigate-a-missing-report",
       "menuIds": [
         "nodes.analytics"
@@ -2552,6 +2676,58 @@
       "url": "https://bidocms.com/docs/?article=analytics-page-google-analytics#interpret-missing-data",
       "menuIds": [
         "nodes.analytics"
+      ]
+    },
+    {
+      "id": "en/analytics-page-performance#:1",
+      "articleId": "analytics-page-performance",
+      "locale": "en",
+      "title": "Measure a page with CrUX and Lighthouse",
+      "heading": "Measure a page with CrUX and Lighthouse",
+      "anchor": "",
+      "body": "Open Pages → selected page → selected language → Page Performance to measure a published page's speed, accessibility and other quality signals. The view keeps separate mobile and desktop results and shows how measurements change over time.",
+      "url": "https://bidocms.com/docs/?article=analytics-page-performance",
+      "menuIds": [
+        "nodes.performance"
+      ]
+    },
+    {
+      "id": "en/analytics-page-performance#check-a-published-url:1",
+      "articleId": "analytics-page-performance",
+      "locale": "en",
+      "title": "Measure a page with CrUX and Lighthouse",
+      "heading": "Check a published URL",
+      "anchor": "check-a-published-url",
+      "body": "1. Select the language you want to measure and verify the public URL in the report.\n2. Choose Check now to queue eligible checks. If the language does not yet have a published public URL, publish it first.\n3. Choose Mobile or Desktop to view that device's results. A check can succeed for one provider while the other is still pending or lacks available data.\n4. Read the source, measurement date and URL before comparing results. A saved measurement for a previous address describes that earlier address.\n\nYour role needs Pages → Page Performance and access to the page. Collection requires the performance service to be configured and is subject to available service and provider quotas.",
+      "url": "https://bidocms.com/docs/?article=analytics-page-performance#check-a-published-url",
+      "menuIds": [
+        "nodes.performance"
+      ]
+    },
+    {
+      "id": "en/analytics-page-performance#read-the-field-and-lab-results:1",
+      "articleId": "analytics-page-performance",
+      "locale": "en",
+      "title": "Measure a page with CrUX and Lighthouse",
+      "heading": "Read the field and lab results",
+      "anchor": "read-the-field-and-lab-results",
+      "body": "| Source | What it measures |\n| --- | --- |\n| CrUX | Real-world Chrome user experience where the URL has sufficient public data. Use its collection period and available Core Web Vitals, such as LCP, INP and CLS. |\n| Lighthouse | A controlled test of the public URL for the selected device. Review the test's performance, accessibility, best practices and SEO scores. A single lab run can vary with network and server conditions. |\n\nA missing CrUX result can mean that Google has not collected enough eligible visits for the page. You can still review Lighthouse results when a lab measurement is available. These checks are separate from Search Console indexing and GA4 traffic reports.",
+      "url": "https://bidocms.com/docs/?article=analytics-page-performance#read-the-field-and-lab-results",
+      "menuIds": [
+        "nodes.performance"
+      ]
+    },
+    {
+      "id": "en/analytics-page-performance#compare-saved-measurements-and-open-audit-details:1",
+      "articleId": "analytics-page-performance",
+      "locale": "en",
+      "title": "Measure a page with CrUX and Lighthouse",
+      "heading": "Compare saved measurements and open audit details",
+      "anchor": "compare-saved-measurements-and-open-audit-details",
+      "body": "In Measurement history, select one or more metric series. Select a date on the chart to read the available results from that measurement. With the chart focused, the arrow keys move between dates and Enter selects a result. Select Latest result to return to the newest available measurement.\n\nOpen a Lighthouse category to see the saved audit findings for the selected measurement. Expand a finding to review its status, explanation and available estimates. Older measurements may not include saved audit details. Run Check now to collect a fresh result.\n\nCompare Google reporting views · Read Google's indexing status",
+      "url": "https://bidocms.com/docs/?article=analytics-page-performance#compare-saved-measurements-and-open-audit-details",
+      "menuIds": [
+        "nodes.performance"
       ]
     },
     {
@@ -2626,7 +2802,7 @@
       "title": "Read Search Console archive coverage and daily collection status",
       "heading": "Read Search Console archive coverage and daily collection status",
       "anchor": "",
-      "body": "The Performance and Discover reports under Pages → Analytics use an archive collected by the central Search Console service. Opening either report reads available records. Collection continues in the background for published language URLs.",
+      "body": "The Performance and Discover reports under Pages → Analytics use a site-owned archive. BidoCMS collects Search Console data through the configured Google integration service and stores it in this installation’s database. Opening either report reads available records. Collection runs in the background for published language URLs.",
       "url": "https://bidocms.com/docs/?article=analytics-search-console-archive",
       "menuIds": [
         "nodes.analytics"
@@ -2652,7 +2828,7 @@
       "title": "Read Search Console archive coverage and daily collection status",
       "heading": "Check a newly connected or newly published page",
       "anchor": "check-a-newly-connected-or-newly-published-page",
-      "body": "1. In Settings → Search Console, check the active property and verification status.\n2. In Pages, open the intended language variant and verify its saved public URL and publication state.\n3. Reopen Analytics → Performance, use a recent date range and review the archive coverage. If the chart has data, check the detail coverage for the relevant breakdown separately.\n4. Open Search Engines for Google's stored index state, canonical decision and last crawl. If the first examination is pending, use the available manual inspection action when needed.\n5. If opening the same search report later still shows incomplete coverage, record the property, public URL, language, report source, date range and the visible coverage messages when asking the administrator to check collection.\n\nConnection and reconnection start collection for the active property. Scheduled data collection checks recent and unresolved dates in Pacific time. The service keeps observations already collected when reports are temporarily unavailable. Disconnecting hides the archive until the corresponding property and access scope are verified again.\n\nRead a page's search report · Connect Search Console",
+      "body": "1. In Settings → Search Console, check the active property and verification status.\n2. In Pages, open the intended language variant and verify its saved public URL and publication state.\n3. Reopen Analytics → Performance, use a recent date range and review the archive coverage. If the chart has data, check the detail coverage for the relevant breakdown separately.\n4. Open Search Engines for Google's stored index state, canonical decision and last crawl. If the first examination is pending, use the available manual inspection action when needed.\n5. If opening the same search report later still shows incomplete coverage, record the property, public URL, language, report source, date range and the visible coverage messages when asking the administrator to check collection.\n\nConnection and reconnection start collection for the active property. Scheduled data collection checks recent and unresolved dates in Pacific time. The service keeps observations already collected when reports are temporarily unavailable. Disconnecting stops collection and hides the retained archive. Read Connect Search Console for what disconnect and Google Account revocation remove.\n\nRead a page's search report · Connect Search Console",
       "url": "https://bidocms.com/docs/?article=analytics-search-console-archive#check-a-newly-connected-or-newly-published-page",
       "menuIds": [
         "nodes.analytics"
@@ -2807,7 +2983,7 @@
       "title": "Connect Google Analytics 4",
       "heading": "Connect, change property or check access",
       "anchor": "connect-change-property-or-check-access",
-      "body": "1. Open Settings → Analytics and verify the site address.\n2. Select Connect Google Analytics.\n3. Sign in to the account that can access the site's property and allow read access on Google's consent screen.\n4. Back in the panel, confirm Connected and check Property, Time zone and Measurement ID. When there are multiple matching properties, BidoCMS initially picks the matching property with the lowest numeric ID.\n5. Use Change property, select the matching GA4 property for this website, then select Use property. BidoCMS rechecks access when saving the selection.\n6. Use Check access to reverify the selected property, or Reconnect with Google to renew consent.\n\nA rejected or cancelled reconnection preserves a previously saved grant. Disconnect removes the Analytics connection and its report cache. Search Console and Google Business have separate connections.",
+      "body": "1. Open Settings → Analytics and verify the site address.\n2. Select Connect Google Analytics.\n3. Sign in to the account that can access the site's property and allow read access on Google's consent screen. BidoCMS saves the grant after checking access to a matching property.\n4. Back in the panel, confirm Connected and check Property, Time zone and Measurement ID. When there are multiple matching properties, BidoCMS initially picks the matching property with the lowest numeric ID.\n5. Use Change property, select the matching GA4 property for this website, then select Use property. BidoCMS rechecks access when saving the selection.\n6. Use Check access to reverify the selected property, or Reconnect with Google to renew consent.\n\nA rejected or cancelled reconnect preserves a previously saved grant. Choose Disconnect and confirm to clear this installation's Analytics connection, encrypted report cache and pending connection attempts. BidoCMS normally caches historical reports for 15 minutes while connected. Search Console and Google Business connections are managed separately.\n\nRemove BidoCMS from your Google Account third-party connections if you want to revoke the shared Google application grant. This can affect other installations authorized with the same Google account. Neither action removes Analytics information already stored by Google or copies of CSV exports.",
       "url": "https://bidocms.com/docs/?article=integrations-google-analytics#connect-change-property-or-check-access",
       "menuIds": [
         "settings.googleAnalytics"
@@ -2833,7 +3009,7 @@
       "title": "Connect Google Analytics 4",
       "heading": "Troubleshoot the connection",
       "anchor": "troubleshoot-the-connection",
-      "body": "| Panel message or symptom | What to check |\n| --- | --- |\n| Google account does not have Analytics access to this website | Check Google Analytics access in the browser and confirm Viewer or higher access to the correct property and the matching stream URL. |\n| Expected property is missing | Compare the website's root domain and stream default URL, and make sure the same Google account has the intended property listed. |\n| Enable the Analytics Admin and Data APIs | Ask the central service operator to verify that both Google APIs are enabled. |\n| Allow Google Analytics access | Repeat consent and approve Analytics read access. |\n| Service unavailable or site verification fails | Verify the installation's public HTTPS address and ask the administrator to check the central service if the issue persists. |\n| The live card is connected and shows zero | Check realtime traffic in the selected GA4 property and confirm that the website's tracking tag is configured and receiving traffic. |\n\nRead the individual page report",
+      "body": "| Panel message or symptom | What to check |\n| --- | --- |\n| Google account does not have Analytics access to this website | Check Google Analytics access in the browser and confirm Viewer or higher access to the correct property and the matching stream URL. |\n| Expected property is missing | Compare the website's root domain and stream default URL, and make sure the same Google account has the intended property listed. |\n| Enable the Analytics Admin and Data APIs | Ask the central service operator to verify that both Google APIs are enabled. |\n| Allow Google Analytics access | Repeat consent and approve Analytics read access. |\n| Service unavailable or site verification fails | Verify the installation's public HTTPS address and ask the administrator to check the central service if the issue persists. |\n| The live card is connected and shows zero | Check realtime traffic in the selected GA4 property and confirm that the website's tracking tag is configured and receiving traffic. |\n\nRead the BidoCMS Privacy Policy · Read the individual page report",
       "url": "https://bidocms.com/docs/?article=integrations-google-analytics#troubleshoot-the-connection",
       "menuIds": [
         "settings.googleAnalytics"
@@ -3347,7 +3523,7 @@
       "title": "Connect Google Search Console",
       "heading": "Connect and verify access",
       "anchor": "connect-and-verify-access",
-      "body": "1. Open Settings → Search Console.\n2. Check the website address in the connection card.\n3. Select Connect Search Console. Google opens its sign-in and consent screen.\n4. Select the Google account with access to this website and approve the requested Search Console read access.\n5. Back in BidoCMS, confirm the Connected badge. Check Property, Access and Last verified. Access can be Owner, Full user or Restricted user according to Google's grant.\n6. Select Check access if you need to confirm that the account can still read the property.\n\nBidoCMS saves the connection after Google verifies access to the displayed website. The connection reads existing data.",
+      "body": "1. Open Settings → Search Console.\n2. Check the website address in the connection card.\n3. Select Connect Search Console. Google opens its sign-in and consent screen.\n4. Select the Google account with access to this website and approve the requested Search Console read access. Sign-in and consent take place on Google.\n5. Back in BidoCMS, confirm the Connected badge. Check Property, Access and Last verified. Access can be Owner, Full user or Restricted user according to Google's grant.\n6. Select Check access if you need to confirm that the account can still read the property.\n\nBidoCMS saves the connection after Google verifies access to the displayed website. The connection reads existing data. The installation keeps its own grant, archive and inspection records. Search Console reports in BidoCMS are available to authorized CMS users.",
       "url": "https://bidocms.com/docs/?article=integrations-search-console#connect-and-verify-access",
       "menuIds": [
         "settings.searchConsole"
@@ -3360,7 +3536,7 @@
       "title": "Connect Google Search Console",
       "heading": "Reconnect or disconnect",
       "anchor": "reconnect-or-disconnect",
-      "body": "Use Reconnect with Google if access expired, the Google account changed, or the panel displays Reconnect needed. Complete consent before checking reports. A cancelled or failed reconnect preserves the previously saved connection.\n\nUse Disconnect and confirm to hide Search Console reports. The installation keeps the archive and can make it available again after matching property and access scope are verified on reconnection. Google Analytics is managed separately under Settings → Analytics.",
+      "body": "Use Reconnect with Google if access expired, the Google account changed, or the panel displays Reconnect needed. Complete consent before checking reports. A cancelled or failed reconnect preserves the previously saved connection.\n\nUse Disconnect and confirm to remove this installation's stored Search Console credentials, stop collection and hide the reports. The installation retains previously collected Search Console performance and coverage records, its page inventory and URL inspection history. It can use retained data again when the corresponding property and access scope are verified on reconnect.\n\nFor deletion of the retained archive, contact the administrator responsible for the installation. Disconnecting in BidoCMS stops this installation's access. To revoke the shared Google application grant, remove BidoCMS in your Google Account third-party connections. That revocation can affect other installations authorized with the same Google account. It does not delete historical reports from Google or the retained archive from BidoCMS. Google Analytics is managed separately under Settings → Analytics.",
       "url": "https://bidocms.com/docs/?article=integrations-search-console#reconnect-or-disconnect",
       "menuIds": [
         "settings.searchConsole"
@@ -3373,7 +3549,7 @@
       "title": "Connect Google Search Console",
       "heading": "If you cannot connect",
       "anchor": "if-you-cannot-connect",
-      "body": "| Panel message or symptom | What to check |\n| --- | --- |\n| Account has no Search Console access to this website | Sign in to Search Console directly, confirm the property is visible under the intended account, and restart consent with that account. |\n| Allow Search Console access | Approve the permission on Google's consent screen. |\n| Set the public HTTPS website address | Ask the site administrator to check the configured public site address. |\n| The service could not verify this website | Verify that the configured HTTPS website is publicly reachable and points to the correct installation. |\n| The central Google service is awaiting setup | Ask the BidoCMS administrator about service configuration, then choose Refresh status. |\n| The connection changed in another session | Refresh the connection state and start the action again. |\n\nUnderstand page search performance · Inspect a page's index status",
+      "body": "| Panel message or symptom | What to check |\n| --- | --- |\n| Account has no Search Console access to this website | Sign in to Search Console directly, confirm the property is visible under the intended account, and restart consent with that account. |\n| Allow Search Console access | Approve the permission on Google's consent screen. |\n| Set the public HTTPS website address | Ask the site administrator to check the configured public site address. |\n| The service could not verify this website | Verify that the configured HTTPS website is publicly reachable and points to the correct installation. |\n| The central Google service is awaiting setup | Ask the BidoCMS administrator about service configuration, then choose Refresh status. |\n| The connection changed in another session | Refresh the connection state and start the action again. |\n\nRead the BidoCMS Privacy Policy · Understand page search performance · Inspect a page's index status",
       "url": "https://bidocms.com/docs/?article=integrations-search-console#if-you-cannot-connect",
       "menuIds": [
         "settings.searchConsole"
@@ -3513,7 +3689,7 @@
       "title": "Configure email notifications and account email",
       "heading": "Configure email notifications and account email",
       "anchor": "",
-      "body": "Open Settings → General and locate Notification Enable and Method. This configuration supplies the installation's outgoing mail transport. Account recovery and email delivery of temporary passwords depend on a configured mail transport. Monitor alert rules use their own recipient lists.",
+      "body": "Open Settings → General and locate Notification Enable and Method. This configuration supplies the installation's outgoing mail transport. Account recovery and email delivery of temporary passwords depend on a configured mail transport. Monitor alert rules use their own recipient lists.\n\nFor email branding, add private templates to the active theme. Set the delivery provider here.",
       "url": "https://bidocms.com/docs/?article=settings-email-notifications",
       "menuIds": [
         "settings.general"
@@ -3608,7 +3784,7 @@
       "title": "Change the general panel settings",
       "heading": "View the other Settings tabs",
       "anchor": "view-the-other-settings-tabs",
-      "body": "Depending on your role, the workspace also includes Maintenance, OAuth, Search Console, and Analytics. The Analytics tab is the Google Analytics connection workspace. Integrations and operational actions have separate configuration.\n\nSee also Email delivery, Maintenance, and Site General settings.",
+      "body": "Depending on your role, the workspace also includes Maintenance, Under Construction, OAuth, Search Console, Analytics and SSL. The Analytics tab is the Google Analytics connection workspace. Integrations and operational actions have separate configuration.\n\nSee also Email delivery, Maintenance, and Site General settings.",
       "url": "https://bidocms.com/docs/?article=settings-general#view-the-other-settings-tabs",
       "menuIds": [
         "settings",
@@ -3652,6 +3828,97 @@
       "url": "https://bidocms.com/docs/?article=settings-maintenance#factory-reset-day-1-state",
       "menuIds": [
         "settings.maintenance"
+      ]
+    },
+    {
+      "id": "en/settings-ssl#:1",
+      "articleId": "settings-ssl",
+      "locale": "en",
+      "title": "Inspect and manage SSL certificates",
+      "heading": "Inspect and manage SSL certificates",
+      "anchor": "",
+      "body": "Open Settings → SSL to check certificates for the website's public hostnames and, when the installation's certificate service supports it, for the origin server. A proxy or CDN can present a different certificate to visitors from the one presented by the origin.",
+      "url": "https://bidocms.com/docs/?article=settings-ssl",
+      "menuIds": [
+        "settings.ssl"
+      ]
+    },
+    {
+      "id": "en/settings-ssl#check-the-certificate-status:1",
+      "articleId": "settings-ssl",
+      "locale": "en",
+      "title": "Inspect and manage SSL certificates",
+      "heading": "Check the certificate status",
+      "anchor": "check-the-certificate-status",
+      "body": "1. Open the SSL tab and select Refresh status.\n2. Check each Public hostname and any Origin entry separately. Review its status, issuer, expiry date and last check.\n3. If the result reports a domain mismatch, verify the hostnames on the certificate. For an untrusted or expired result, check the certificate chain and validity. An unreachable result calls for checking the relevant server and DNS routing.\n4. Use a fresh browser session to verify the final public URL over HTTPS after any change.\n\nThe SSL tab requires the corresponding Settings permission. Installations without the connected certificate service display public status. Administrators with edit access can manage certificates when that service is available.",
+      "url": "https://bidocms.com/docs/?article=settings-ssl#check-the-certificate-status",
+      "menuIds": [
+        "settings.ssl"
+      ]
+    },
+    {
+      "id": "en/settings-ssl#choose-a-certificate-mode:1",
+      "articleId": "settings-ssl",
+      "locale": "en",
+      "title": "Inspect and manage SSL certificates",
+      "heading": "Choose a certificate mode",
+      "anchor": "choose-a-certificate-mode",
+      "body": "| Mode | When to use it |\n| --- | --- |\n| Keep current certificate | Certificate management remains with the existing server or proxy setup. |\n| Let’s Encrypt (automatic renewal) | Request and renew a certificate through the configured certificate service. DNS and certificate validation for the configured hostnames must be working. |\n| Custom certificate (any issuer) | Upload the certificate with its intermediate chain and the corresponding private key as two PEM files. The panel accepts up to 64 KiB per file, with a combined limit of 90 KiB. |\n\nSelect Apply certificate mode and let the operation finish. Check the operation result, current certificates and renewal date. Treat the private key as confidential. Supply it only through the protected SSL settings of the intended installation.\n\nCheck the public site address",
+      "url": "https://bidocms.com/docs/?article=settings-ssl#choose-a-certificate-mode",
+      "menuIds": [
+        "settings.ssl"
+      ]
+    },
+    {
+      "id": "en/settings-under-construction#:1",
+      "articleId": "settings-under-construction",
+      "locale": "en",
+      "title": "Show a temporary launch page",
+      "heading": "Show a temporary launch page",
+      "anchor": "",
+      "body": "Open Settings → Under Construction to prepare a temporary homepage for a launch or maintenance notice. You can preview it before making it the homepage, use the built-in design or upload a complete HTML document.",
+      "url": "https://bidocms.com/docs/?article=settings-under-construction",
+      "menuIds": [
+        "settings.underConstruction"
+      ]
+    },
+    {
+      "id": "en/settings-under-construction#set-the-message-and-preview-it:1",
+      "articleId": "settings-under-construction",
+      "locale": "en",
+      "title": "Show a temporary launch page",
+      "heading": "Set the message and preview it",
+      "anchor": "set-the-message-and-preview-it",
+      "body": "1. Enter a Page title and Message, or leave a field blank to use its default.\n2. Choose Save homepage and text settings.\n3. Select View saved page to open the preview at /under-construction.\n4. When you are ready to replace the homepage, turn on Show this page on the homepage and save again. Verify the public homepage from an unauthenticated browser.\n\nThe launch page uses a noindex directive. The homepage switch applies to the home route. Use the website's access controls when you need to restrict access to other public routes.",
+      "url": "https://bidocms.com/docs/?article=settings-under-construction#set-the-message-and-preview-it",
+      "menuIds": [
+        "settings.underConstruction"
+      ]
+    },
+    {
+      "id": "en/settings-under-construction#use-a-custom-html-design:1",
+      "articleId": "settings-under-construction",
+      "locale": "en",
+      "title": "Show a temporary launch page",
+      "heading": "Use a custom HTML design",
+      "anchor": "use-a-custom-html-design",
+      "body": "Select Upload HTML file and choose one UTF-8 HTML document up to 1 MiB. Embed styles and images or reference hosted assets. The upload replaces the design shown in the preview as soon as it succeeds, and it also changes what visitors see if the homepage switch is on. The saved title and message remain available for the built-in design. Custom designs run in an isolated browser context and cannot submit forms or make background network requests.\n\nChoose Replace HTML file to upload another design or Remove HTML file to restore the built-in design while retaining those settings. Open the saved preview after either action.",
+      "url": "https://bidocms.com/docs/?article=settings-under-construction#use-a-custom-html-design",
+      "menuIds": [
+        "settings.underConstruction"
+      ]
+    },
+    {
+      "id": "en/settings-under-construction#restore-the-published-homepage:1",
+      "articleId": "settings-under-construction",
+      "locale": "en",
+      "title": "Show a temporary launch page",
+      "heading": "Restore the published homepage",
+      "anchor": "restore-the-published-homepage",
+      "body": "Clear Show this page on the homepage, select Save homepage and text settings, and load the public homepage again. When Cloudflare cache clearing is pending, the panel asks you to save the homepage settings again to retry. The regular homepage comes from your published output.",
+      "url": "https://bidocms.com/docs/?article=settings-under-construction#restore-the-published-homepage",
+      "menuIds": [
+        "settings.underConstruction"
       ]
     },
     {

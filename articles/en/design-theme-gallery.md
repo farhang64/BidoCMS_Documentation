@@ -33,4 +33,4 @@ At the archive root, BidoCMS expects a `setting.json` file and a `components/` d
 
 Example component paths are `components/StoryCard/StoryCard.html` and `components/StoryCard/StoryCard.css`. Use a supported theme package structure when creating files in the editor. Keep deployment credentials in the server's environment configuration.
 
-[Theme code editor](design-theme-code-editor.md) · [Deploy from Git](design-theme-git.md) · [Map site page types](site-page-types.md)
+[Brand transactional emails](design-theme-email-templates.md) · [Theme code editor](design-theme-code-editor.md) · [Deploy from Git](design-theme-git.md) · [Map site page types](site-page-types.md)

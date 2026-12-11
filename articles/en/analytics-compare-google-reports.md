@@ -8,6 +8,7 @@ BidoCMS has several Google reporting views. Choose one by the question you want 
 | Did a page receive traffic from Discover? | **Pages → Analytics → Discover** | The page's Google Discover activity where Google returns sufficient data. |
 | Which sessions, events and engagement did GA4 record for this page? | **Pages → Analytics → Analytics** | The localized page path and matching GA4 website streams in the selected property. |
 | How many users were active on the website recently? | **Notifications → Google Analytics live** | Realtime active users for matching website streams in the selected GA4 property. |
+| How did the page perform for real users or in a controlled test? | **Pages → Page Performance** | CrUX field data where available and Lighthouse lab measurements for the selected URL and device. |
 | Has Google indexed the localized URL, and which canonical does it use? | **Pages → Search Engines** | Google's stored inspection for the exact localized public URL. |
 
 ## Compare dates and filters
@@ -24,4 +25,4 @@ Search Console measures activity in Google surfaces. GA4 measures activity it re
 4. For recent publication or canonical changes, use **Search Engines** and compare Google's last crawl with the publication timing.
 5. For historical search traffic, check the archive coverage. For GA4 traffic, verify the selected property and compare the public tracking stream in GA4.
 
-[Read Search Console data](analytics-page-search-console.md) · [Read historical GA4](analytics-page-google-analytics.md) · [Read realtime GA4](dashboard-live-analytics.md) · [Inspect indexing status](tools-page-search-engines.md)
+[Read Search Console data](analytics-page-search-console.md) · [Read historical GA4](analytics-page-google-analytics.md) · [Read realtime GA4](dashboard-live-analytics.md) · [Inspect indexing status](tools-page-search-engines.md) · [Measure page quality](analytics-page-performance.md)

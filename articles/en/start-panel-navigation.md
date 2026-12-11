@@ -19,9 +19,14 @@ The BidoCMS panel is the administration workspace for one installation. Open the
 | **Open Website** | Opens the public website. Check the public page there after publishing. |
 | **Publish All Pages** | Starts a site-wide publication for roles allowed to publish. Use it for changes intended to affect the whole site. |
 | Contextual actions | The current workspace can add controls such as **Refresh notifications**, a page publication action, or a theme-related publication action. |
+| **Appearance** | Switches the panel between **Light**, **Dark** and **System**. The preference is saved for your CMS account. **System** follows your device appearance. |
 | **Help** | Opens the English documentation for BidoCMS in another browser tab. |
 
 On mobile, the **Website and publishing actions** button opens a compact menu for site and publishing actions. The side menu and the header actions serve different purposes. The product name and version appear in the header. A site can also show its own name and image.
+
+## Check the installed core version
+
+If your role includes **Core Versions**, open it from the sidebar. Compare **Installed version** with the published release entries. Expand an entry to read its recorded changes and follow its GitHub links if you have repository access. Use the installed version when reporting a panel behavior or missing feature.
 
 ## Which menus you can see
 
@@ -33,7 +38,7 @@ Select your display name in the sidebar to open **Profile**. Use **Log out** to 
 | --- | --- |
 | Change public content or upload images | **Pages**, **Images**, or **Site**, depending on the change |
 | Confirm a change is publicly visible | **Publish**, then **Open Website** |
-| Find site health and recent activity | **Notification**, **Monitor**, or **Console** |
+| Find site health and recent activity | **Notifications**, **Monitor**, or **Console** |
 | Manage team access | **Users → Roles** or **Users → Users** |
 | Change panel defaults or configure connections | **Settings** |
 | Reuse website content in another CMS | **Export** |

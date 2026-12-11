@@ -27,9 +27,19 @@ Use **Insert/edit image** to select an image from the album. The section's templ
 | Document outline | Heading levels and heading text. Select a heading to navigate to it. |
 | Search Console queries | Web search queries for the saved page URL when Search Console is connected and you have access. The editor uses up to the last 90 days and orders results by impressions. |
 | Word & phrase frequency | Frequent single words and phrases. Phrase-length filters, hover highlights, and match navigation help review repeated text. Common words are excluded for the text language. |
+| **Links** | Ancestor and sibling pages in the current language, target keywords, and controls for building or removing links when available. |
 | Document overview | Counts for words, unique words, characters, and headings. |
 | AI writing assistant | AI writing controls for selected text or the current document, subject to provider configuration and access. |
 
 Drag the separator to adjust the available width where the layout shows the insights panel beside the editor. With the separator focused, the arrow keys also resize it. Home and End set its smallest and largest available widths. Review AI suggestions and save the text after applying changes. If Search Console queries are unavailable, first save a valid page URL for the selected language and check the [page's Search Console connection and data](analytics-page-search-console.md).
+
+## Add links from the insights sidebar
+
+1. Open **Links** in the editor sidebar. Review the published ancestor pages and sibling pages in the same language.
+2. Select one anchor phrase per internal destination from that page’s [target search keywords](content-page-main-content.md). Under **External links**, enter **Anchor text** and the full **URL** on another site. Choose **Add another link** for another destination.
+3. Select an available AI credential and model, then use **Link selected anchors**. The editor reuses a suitable phrase already in the draft and can ask the selected model to revise a passage where a phrase needs to be introduced.
+4. Verify each link and nearby wording. Use **Undo link changes** if you need to reverse the latest eligible operation, then save.
+
+**Remove all links** removes link markup from the draft and keeps the visible content. Review the resulting draft before saving.
 
 [AI writing assistant](ai-rich-text-editor.md) · [Site page type mappings](site-page-types.md) · [Media album](media-image-album.md) · [Publishing](site-publishing.md)

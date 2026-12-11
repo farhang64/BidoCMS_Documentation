@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceRevision": "f3750b563aca4b86dfd09de17424fd0ccb47c50e2f050f43ff677ff71538d597",
+  "sourceRevision": "f2137ed640ba5507962d9872759a7bacf19e946acef63d88621474ed447da8c5",
   "defaultLocale": "en",
   "locales": [
     {
@@ -250,6 +250,7 @@
       "description": "The BidoCMS panel is the administration workspace for one installation. Open the sign-in address supplied by your administrator. Each installation can have its own site domain and CMS address.",
       "path": "articles/en/start-panel-navigation.md",
       "keywords": [
+        "Core Versions",
         "Help",
         "start panel navigation"
       ],
@@ -265,15 +266,22 @@
           "level": 2
         },
         {
+          "id": "check-the-installed-core-version",
+          "title": "Check the installed core version",
+          "level": 2
+        },
+        {
           "id": "which-menus-you-can-see",
           "title": "Which menus you can see",
           "level": 2
         }
       ],
       "routes": [
+        "Core Versions",
         "Help"
       ],
       "menuIds": [
+        "coreVersions",
         "help"
       ]
     },
@@ -677,6 +685,11 @@
           "level": 2
         },
         {
+          "id": "set-title-and-description-defaults-for-a-language",
+          "title": "Set title and description defaults for a language",
+          "level": 2
+        },
+        {
           "id": "delete-a-language",
           "title": "Delete a language",
           "level": 2
@@ -694,7 +707,7 @@
       "locale": "en",
       "section": "site",
       "title": "Site page types and theme template mappings",
-      "description": "Open Site → Site NodeType to manage site page types. A site page type is the option selected under Pages → General → Node type. It connects the same page to a theme template for each configured website language.",
+      "description": "Open Site → Page types to manage site page types. A site page type is the option selected under Pages → General → Node type. It connects the same page to a theme template for each configured website language.",
       "path": "articles/en/site-page-types.md",
       "keywords": [
         "Page types",
@@ -704,6 +717,11 @@
         {
           "id": "add-and-map-a-page-type",
           "title": "Add and map a page type",
+          "level": 2
+        },
+        {
+          "id": "set-localized-metadata-defaults-for-one-page-type",
+          "title": "Set localized metadata defaults for one page type",
           "level": 2
         },
         {
@@ -788,6 +806,11 @@
         {
           "id": "read-the-publish-queue",
           "title": "Read the Publish Queue",
+          "level": 2
+        },
+        {
+          "id": "understand-resource-waits",
+          "title": "Understand resource waits",
           "level": 2
         }
       ],
@@ -988,6 +1011,11 @@
           "level": 2
         },
         {
+          "id": "apply-metadata-prefixes-and-suffixes",
+          "title": "Apply metadata prefixes and suffixes",
+          "level": 2
+        },
+        {
           "id": "troubleshoot-a-url-or-short-link",
           "title": "Troubleshoot a URL or short link",
           "level": 2
@@ -1151,6 +1179,11 @@
         {
           "id": "text-insights",
           "title": "Text insights",
+          "level": 2
+        },
+        {
+          "id": "add-links-from-the-insights-sidebar",
+          "title": "Add links from the insights sidebar",
           "level": 2
         }
       ],
@@ -1400,6 +1433,36 @@
       ],
       "menuIds": [
         "themes.editor"
+      ]
+    },
+    {
+      "id": "design-theme-email-templates",
+      "locale": "en",
+      "section": "design",
+      "title": "Brand transactional email with theme templates",
+      "description": "A theme can provide private HTML templates for the CMS email sender. Use them to brand account verification, account creation, temporary passwords, password resets, contact submissions and monitoring alerts. SMTP settings still control how the messages are delivered.",
+      "path": "articles/en/design-theme-email-templates.md",
+      "keywords": [
+        "Themes",
+        "design theme email templates"
+      ],
+      "headings": [
+        {
+          "id": "add-a-layout-or-message-template",
+          "title": "Add a layout or message template",
+          "level": 2
+        },
+        {
+          "id": "activate-and-verify",
+          "title": "Activate and verify",
+          "level": 2
+        }
+      ],
+      "routes": [
+        "Themes → Themes"
+      ],
+      "menuIds": [
+        "themes.themes"
       ]
     },
     {
@@ -1805,6 +1868,41 @@
       ]
     },
     {
+      "id": "analytics-page-performance",
+      "locale": "en",
+      "section": "analytics",
+      "title": "Measure a page with CrUX and Lighthouse",
+      "description": "Open Pages → selected page → selected language → Page Performance to measure a published page's speed, accessibility and other quality signals. The view keeps separate mobile and desktop results and shows how measurements change over time.",
+      "path": "articles/en/analytics-page-performance.md",
+      "keywords": [
+        "Page Performance",
+        "analytics page performance"
+      ],
+      "headings": [
+        {
+          "id": "check-a-published-url",
+          "title": "Check a published URL",
+          "level": 2
+        },
+        {
+          "id": "read-the-field-and-lab-results",
+          "title": "Read the field and lab results",
+          "level": 2
+        },
+        {
+          "id": "compare-saved-measurements-and-open-audit-details",
+          "title": "Compare saved measurements and open audit details",
+          "level": 2
+        }
+      ],
+      "routes": [
+        "Pages → Page Performance"
+      ],
+      "menuIds": [
+        "nodes.performance"
+      ]
+    },
+    {
       "id": "analytics-page-search-console",
       "locale": "en",
       "section": "analytics",
@@ -1849,7 +1947,7 @@
       "locale": "en",
       "section": "analytics",
       "title": "Read Search Console archive coverage and daily collection status",
-      "description": "The Performance and Discover reports under Pages → Analytics use an archive collected by the central Search Console service. Opening either report reads available records. Collection continues in the background for published language URLs.",
+      "description": "The Performance and Discover reports under Pages → Analytics use a site-owned archive. BidoCMS collects Search Console data through the configured Google integration service and stores it in this installation’s database. Opening either report reads available records. Collection runs in the background for published language URLs.",
       "path": "articles/en/analytics-search-console-archive.md",
       "keywords": [
         "Analytics",
@@ -2585,6 +2683,71 @@
       ]
     },
     {
+      "id": "settings-ssl",
+      "locale": "en",
+      "section": "settings",
+      "title": "Inspect and manage SSL certificates",
+      "description": "Open Settings → SSL to check certificates for the website's public hostnames and, when the installation's certificate service supports it, for the origin server. A proxy or CDN can present a different certificate to visitors from the one presented by the origin.",
+      "path": "articles/en/settings-ssl.md",
+      "keywords": [
+        "SSL",
+        "settings ssl"
+      ],
+      "headings": [
+        {
+          "id": "check-the-certificate-status",
+          "title": "Check the certificate status",
+          "level": 2
+        },
+        {
+          "id": "choose-a-certificate-mode",
+          "title": "Choose a certificate mode",
+          "level": 2
+        }
+      ],
+      "routes": [
+        "Settings → SSL"
+      ],
+      "menuIds": [
+        "settings.ssl"
+      ]
+    },
+    {
+      "id": "settings-under-construction",
+      "locale": "en",
+      "section": "settings",
+      "title": "Show a temporary launch page",
+      "description": "Open Settings → Under Construction to prepare a temporary homepage for a launch or maintenance notice. You can preview it before making it the homepage, use the built-in design or upload a complete HTML document.",
+      "path": "articles/en/settings-under-construction.md",
+      "keywords": [
+        "Under Construction",
+        "settings under construction"
+      ],
+      "headings": [
+        {
+          "id": "set-the-message-and-preview-it",
+          "title": "Set the message and preview it",
+          "level": 2
+        },
+        {
+          "id": "use-a-custom-html-design",
+          "title": "Use a custom HTML design",
+          "level": 2
+        },
+        {
+          "id": "restore-the-published-homepage",
+          "title": "Restore the published homepage",
+          "level": 2
+        }
+      ],
+      "routes": [
+        "Settings → Under Construction"
+      ],
+      "menuIds": [
+        "settings.underConstruction"
+      ]
+    },
+    {
       "id": "users-account-management",
       "locale": "en",
       "section": "users",
@@ -3278,6 +3441,11 @@
       "parent": "nodes"
     },
     {
+      "id": "nodes.performance",
+      "label": "Page Performance",
+      "parent": "nodes"
+    },
+    {
       "id": "images",
       "label": "Images",
       "parent": null
@@ -3703,6 +3871,11 @@
       "parent": "settings"
     },
     {
+      "id": "settings.underConstruction",
+      "label": "Under Construction",
+      "parent": "settings"
+    },
+    {
       "id": "settings.oauth",
       "label": "OAuth",
       "parent": "settings"
@@ -3716,6 +3889,16 @@
       "id": "settings.googleAnalytics",
       "label": "Google Analytics",
       "parent": "settings"
+    },
+    {
+      "id": "settings.ssl",
+      "label": "SSL",
+      "parent": "settings"
+    },
+    {
+      "id": "coreVersions",
+      "label": "Core Versions",
+      "parent": null
     },
     {
       "id": "login",

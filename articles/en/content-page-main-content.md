@@ -11,6 +11,7 @@ Open **Pages**, select a page and its website language, then choose **Main Conte
 | Redirect URL | Optional internal destination path for requests to this page's address. Use the **Redirects** menu for new or changed external destinations. |
 | Title | Browser tab title and generated HTML title. Enter a clear localized title. |
 | Description | Generated meta description for this language. |
+| Target search keywords | Editorial keywords for this page language, one keyword or phrase per line. Related pages can use them as suggested link text in the editor. This field serves the editor workflow. |
 | H1 | Primary visible heading when the theme displays the page H1. |
 | index | Generated page robots metadata. Off produces noindex and nofollow. |
 | publish | Whether this language version is included in normal public page generation. |
@@ -27,6 +28,10 @@ Open **Pages**, select a page and its website language, then choose **Main Conte
 7. Preview and publish.
 
 [Site language settings](site-languages.md) contribute the language root used by generated canonical and alternate links. The core publisher writes the stored **URL** path to the output. Verify the live path, canonical URL, alternate language links, and sitemap agree, especially when the installation also uses a language prefix. Changing **Title** and **H1** can have different effects because the theme renders headings and the CMS generates metadata.
+
+## Apply metadata prefixes and suffixes
+
+The **Apply title prefix**, **Apply title suffix**, **Apply description prefix** and **Apply description suffix** controls are independent for each page language. Defaults can come from the [site page type](site-page-types.md) or [website language](site-languages.md). The controls show the available values. Save the language after setting the switches, then preview the generated title and description. Keep any enabled shared text out of the base field to avoid repeating it.
 
 ## Troubleshoot a URL or short link
 
